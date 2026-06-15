@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "292575380265",
+    "project_id": "bdpueba1",
+    "storage_bucket": "bdpueba1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:292575380265:android:e90dce899071e3fced6d38",
+        "android_client_info": {
+          "package_name": "com.alvarado.sistemadecontrol"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzgcC9wOEU1iiq45ukgJ_Visstvm9dhSU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:292575380265:android:7309f8bc5e5b9121ed6d38",
+        "android_client_info": {
+          "package_name": "com.example.sistemadecontrol"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzgcC9wOEU1iiq45ukgJ_Visstvm9dhSU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
